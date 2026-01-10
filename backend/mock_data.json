@@ -1,0 +1,8 @@
+[
+    { "university": "University A", "answers": ["Tokyo", "Apple", "2"] },
+    { "university": "University A", "answers": ["Osaka", "Apple", "2"] },
+    { "university": "University B", "answers": ["Tokyo", "Apple", "2"] },
+    { "university": "University C", "answers": ["Tokyo", "Banana", "3"] },
+    { "university": "University D", "answers": ["Kyoto", "Orange", "5"] },
+    { "university": "University B", "answers": ["Tokyo", "Apple", "2"] }
+]

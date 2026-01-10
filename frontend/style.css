@@ -1,0 +1,147 @@
+:root {
+    --primary-color: #ff9a9e;
+    --secondary-color: #fecfef;
+    --accent-color: #a18cd1;
+    --text-color: #555;
+    --bg-color: #fff0f5; /* Lavender Blush */
+    --card-bg: #ffffff;
+}
+
+body {
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    color: var(--primary-color);
+    font-size: 2.5em;
+    margin: 0;
+}
+
+header p {
+    color: var(--accent-color);
+    font-size: 1.2em;
+}
+
+h2 {
+    color: var(--accent-color);
+    text-align: center;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 2px dashed var(--secondary-color);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.ranking-section, .chart-section {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+#ranking-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.rank-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+    border: 2px solid transparent;
+}
+
+.rank-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary-color);
+}
+
+.rank-card.top-1 {
+    background: linear-gradient(135deg, #fff, #fff8e1); /* Gold tint */
+    border: 2px solid #ffd700;
+}
+
+.rank-badge {
+    font-size: 1.5em;
+    font-weight: bold;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    margin-right: 15px;
+}
+
+.top-1 .rank-badge { background-color: #ffd700; color: white; }
+.top-2 .rank-badge { background-color: #c0c0c0; color: white; }
+.top-3 .rank-badge { background-color: #cd7f32; color: white; }
+
+.uni-info {
+    flex-grow: 1;
+    text-align: left;
+}
+
+.uni-name {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.uni-participants {
+    font-size: 0.9em;
+    color: #999;
+}
+
+.score-rate {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.chart-container {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: relative;
+    height: 400px;
+}
+
+footer {
+    text-align: center;
+    color: #999;
+    font-size: 0.8em;
+    margin-top: 40px;
+}
+
+.loading {
+    color: var(--accent-color);
+    font-weight: bold;
+}
